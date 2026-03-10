@@ -73,7 +73,7 @@ Ensure you have the following installed on your local environment:
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Sayantan-dev1003/XpressDM_Task1.git
    cd XpressDM
    ```
 
